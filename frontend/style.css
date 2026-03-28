@@ -1,0 +1,43 @@
+h1.login-title {
+    margin: auto;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-form, .admin-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    margin: 0 auto 20px;
+    gap: 20px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+}
+
+#list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    border: 1px solid brown;
+}

@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="login-title">Login here</h1>
+
+    <div class="login-form">
+        <input type="text" placeholder="Enter username" id="login_username">
+        <input type="password" placeholder="Enter Password" id="login_password">
+
+        <select name="" id="login_role">
+            <option value="customer">
+                Customer
+            </option>
+            <option value="admin">
+                Admin
+            </option>
+        </select>
+
+        <button onclick="login()">Login</button>
+        <p>
+            Or <a href="/frontend/signup.html">Not registered ? Signup here!</a>
+        </p>
+    </div>
+</body>
+
+<script src="app.js"></script>
+</html>

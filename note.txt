@@ -1,0 +1,22 @@
+// Implementation
+
+// Ecommerce App
+
+// Features
+
+
+// Login/Registration layer
+// We will ask if you are a admin or a customer
+// We show the login page, signup page
+
+
+Customer they see customer workflow based on login --> 
+// Customer Workflow (web page that customers see)
+// Showing the list of products
+// Search for the product
+
+
+// Admin see the admin workflow based on login
+// Admin workflow (web page that an admin sees)
+// Adding a product
+// Deleting a product
